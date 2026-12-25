@@ -2,7 +2,7 @@
 
 **A few small, self-contained files that show how I write production code. Each one is complete, commented with the reason it exists, and free of anything specific to a product.**
 
-Built and run by [Mark King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/). The products themselves are private, see the [case studies](https://github.com/markdeleapking) for what they do.
+Built and run by [Mark DeLeap King](https://markdeleapking.com) at [CloudVerg](https://cloudverg.com/). The products themselves are private, see the [case studies](https://github.com/markdeleapking) for what they do.
 
 ## What is here
 
